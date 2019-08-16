@@ -1,4 +1,4 @@
-# Spark
+# Spark core
 ##  RDD(resilient distributed dataset)弹性分布式数据集
 1. RDD is a  fault-tolerant  collection of elements partitioned across the nodes of the cluster that can be **operated on in parallel**
 2. There are two ways to create RDDs: **parallelizing** an existing collection in your driver program, or **referencing** a dataset in an external storage system
@@ -15,3 +15,8 @@
 4. Accumulators are variables that are only “added” to through an associative and commutative operation and can therefore be efficiently supported in parallel. They can be used to implement counters (as in MapReduce) or sums.
 5. For accumulator, updates performed inside actions only, Spark guarantees that each task’s update to the accumulator will only be applied once, restarted tasks will not update the value. In transformations, users should be aware of that each task’s update may be applied more than once if tasks or job stages are re-executed.
 6. Accumulators do not change the lazy evaluation model of Spark.
+
+# Spark Streaming
+## discretized stream or DStream
+1. DStream represents a continuous stream of data,  represented as a sequence of RDDs. 
+2. Each RDD in a DStream contains data from a certain interval. Any operation applied on a DStream translates to operations on the underlying RDDs.
