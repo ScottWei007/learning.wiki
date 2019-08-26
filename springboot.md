@@ -1,0 +1,1 @@
+springboot如何自动配置：https://sylvanassun.github.io/2018/01/08/2018-01-08-spring_boot_auto_configure/
