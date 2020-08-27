@@ -1,3 +1,3 @@
 1. netty系列：https://blog.csdn.net/linuu
 2. netty好文：https://segmentfault.com/a/1190000007282628
-3.五种io模型：https://blog.csdn.net/ocean_fan/article/details/79622956
+3. 五种io模型：https://blog.csdn.net/ocean_fan/article/details/79622956
